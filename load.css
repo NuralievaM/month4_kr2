@@ -1,0 +1,13 @@
+.products{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card{
+    width: 200px;
+    border: 1px solid blueviolet;
+    padding: 10px;
+    border-radius: 10px;
+}

@@ -1,0 +1,22 @@
+[
+    {"id": 1,
+    "name":"first",
+    "price":500,
+    "inStock":true
+    },
+    {"id": 2,
+    "name":"second",
+    "price":300,
+    "inStock":false
+    },
+    {"id": 3,
+    "name":"third",
+    "price":100,
+    "inStock":true
+    },
+    {"id": 4,
+    "name":"fourth",
+    "price":600,
+    "inStock":false
+    }
+]
